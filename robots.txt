@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saha-likhon.github.io/nabbo-bot-site/sitemap.xml
