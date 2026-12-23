@@ -1,132 +1,78 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nabbo Bot — Grab any video. Keep it forever.</title>
-<meta name="description" content="Nabbo Bot is a free Telegram video and audio downloader. Send a link, pick your quality, and the file arrives in chat. No ads, no sign-up.">
-<link rel="icon" href="https://getnabbo.asf.run/favicon.png">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Nabbo Bot — Grab any video. Keep it forever.">
-<meta property="og:description" content="Free Telegram video and audio downloader. Send a link, pick quality up to 2160p, download in chat.">
-<meta property="og:image" content="https://getnabbo.asf.run/og-nabbo.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nabbo Bot — Grab any video. Keep it forever.">
-<meta name="twitter:description" content="Free Telegram video and audio downloader. Send a link, pick quality, download in chat.">
-<meta name="twitter:image" content="https://getnabbo.asf.run/og-nabbo.png">
-<link rel="canonical" href="https://saha-likhon.github.io/nabbo-bot-site/">
-<meta name="robots" content="index, follow">
-<meta property="og:url" content="https://saha-likhon.github.io/nabbo-bot-site/">
-<meta property="og:locale" content="en_US">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nabbo Bot","applicationCategory":"MultimediaApplication","operatingSystem":"Telegram","description":"Nabbo Bot is a free Telegram video and audio downloader. Send a link, pick your quality up to 2160p, and the file arrives in chat. No ads, no sign-up.","url":"https://saha-likhon.github.io/nabbo-bot-site/","image":"https://getnabbo.asf.run/og-nabbo.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://t.me/nabdownloader_bot","https://getnabbo.asf.run/","https://github.com/saha-likhon/Nabbo"]}
-</script>
-<script>
-(function(){try{var t=localStorage.getItem('nabbo-bot-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
-</script>
+<title>Nabbo Bot: Telegram video downloader</title>
+<meta name="description" content="Grab any video. Keep it forever. A free Telegram video downloader bot with no ads and no sign-up.">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ffffff;--surface:#f6f6f7;--text:#141416;--muted:#5b5b62;--border:#e4e4e8;--accent:#f26d21;--accent-text:#ffffff}
-html[data-theme="dark"]{--bg:#101012;--surface:#1a1a1e;--text:#f4f4f5;--muted:#a7a7b0;--border:#2b2b31;--accent:#f26d21;--accent-text:#ffffff}
-*{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-a{color:inherit}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}
-.brand img{width:40px;height:40px;border-radius:50%;background:#fff}
-.toggle{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:14px}
-.hero{text-align:center;padding:56px 0 40px}
-.hero img.logo{width:120px;height:120px;border-radius:50%;background:#fff}
-h1{font-size:42px;line-height:1.15;margin:22px 0 12px}
-.hero p{color:var(--muted);font-size:18px;max-width:620px;margin:0 auto 28px}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-text);text-decoration:none;font-weight:700;padding:14px 30px;border-radius:999px;font-size:17px}
-.btn.secondary{background:var(--surface);color:var(--text);border:1px solid var(--border);margin-left:10px}
-.handle{color:var(--muted);margin-top:14px;font-size:15px}
-section{padding:36px 0}
-h2{font-size:28px;margin:0 0 20px;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
-.card h3{margin:0 0 8px;font-size:18px}
-.card p{margin:0;color:var(--muted)}
-.steps{max-width:640px;margin:0 auto;padding:0;list-style:none;counter-reset:step}
-.steps li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--border)}
-.steps li:last-child{border-bottom:none}
-.steps .n{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-text);font-weight:700;display:flex;align-items:center;justify-content:center}
-.steps p{margin:4px 0 0;color:var(--muted)}
-.faq{max-width:720px;margin:0 auto}
-.faq details{border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;background:var(--surface)}
-.faq summary{font-weight:700;cursor:pointer}
-.faq p{color:var(--muted);margin:10px 0 0}
-footer{border-top:1px solid var(--border);padding:28px 0 40px;text-align:center;color:var(--muted);font-size:15px}
-footer a{color:var(--text);font-weight:600}
-@media(max-width:600px){h1{font-size:32px}.btn.secondary{margin-left:0;margin-top:12px}}
+:root{--bg:#eef0f6;--card:#fff;--ink:#191a2e;--mute:#51536b;--or:#f97316;--sh:#191a2e;color-scheme:light}
+:root[data-theme=dark]{--bg:#15162a;--card:#21233d;--ink:#f1f2fb;--mute:#b3b6d3;--sh:#05050c;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3,.px,.btn{font-family:'Pixelify Sans',monospace;line-height:1.15}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.brand{display:flex;gap:10px;align-items:center;font-size:24px;font-weight:700}
+.box{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--sh)}
+.btn{display:inline-block;padding:12px 18px;font-size:18px;font-weight:700;border:3px solid var(--ink);background:var(--card);color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--sh);cursor:pointer}
+.btn.main{background:var(--or);color:#191a2e}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:40px 20px 64px}
+h1{font-size:clamp(40px,7vw,68px)}
+.hero p{color:var(--mute);font-size:18px;margin:18px 0 26px}
+.row{display:flex;flex-wrap:wrap;gap:16px}
+.game{padding:18px;text-align:center}
+#bot{width:140px;height:140px;shape-rendering:crispEdges;animation:hop 1.6s steps(2) infinite}
+@keyframes hop{50%{transform:translateY(-8px)}}
+.bar{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;padding:3px;border:3px solid var(--ink);margin:16px 0}
+.bar i{height:16px}.bar i.on{background:var(--or)}
+.picks{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{padding:16px 20px 56px}h2{font-size:34px;margin-bottom:24px}h3{font-size:22px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.grid .box{padding:18px}.grid p,.steps p,details p{color:var(--mute)}
+.steps{list-style:none;counter-reset:s;display:grid;gap:18px}.steps li{counter-increment:s;display:flex;gap:16px;padding:16px}
+.steps li::before{content:counter(s);flex:0 0 44px;height:44px;display:grid;place-items:center;background:var(--or);color:#191a2e;border:3px solid #191a2e;font:700 22px 'Pixelify Sans',monospace}
+.app{padding:28px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap;border-top:12px solid var(--or)}
+details{padding:14px 18px;margin-bottom:18px}summary{cursor:pointer;font-weight:600}
+footer{border-top:3px solid var(--ink);padding:24px 20px;text-align:center}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-<a class="brand" href="#"><img src="https://getnabbo.asf.run/favicon.png" alt="Nabbo logo">Nabbo Bot</a>
-<button class="toggle" id="themeToggle" type="button">Dark mode</button>
-</header>
-
-<div class="hero">
-<img class="logo" src="https://getnabbo.asf.run/favicon.png" alt="Nabbo orange robot logo">
-<h1>Grab any video.<br>Keep it forever.</h1>
-<p>Nabbo Bot downloads video and audio right inside Telegram. Send a link, pick your quality, and the file arrives in chat. Free, no ads, no sign-up.</p>
-<a class="btn" href="https://t.me/nabdownloader_bot">Open Nabbo Bot</a>
-<a class="btn secondary" href="https://getnabbo.asf.run/">Get the Nabbo app</a>
-<div class="handle">@nabdownloader_bot on Telegram</div>
-</div>
-
-<section>
-<h2>What Nabbo Bot can do</h2>
-<div class="grid">
-<div class="card"><h3>Video up to 2160p</h3><p>Pick the quality you want, up to 2160p when the source offers it, with file sizes shown before you download.</p></div>
-<div class="card"><h3>Audio as MP3 or M4A</h3><p>Save just the sound from any video, ready to play anywhere.</p></div>
-<div class="card"><h3>Subtitles and thumbnails</h3><p>Grab subtitle files and the video thumbnail along with your download.</p></div>
-<div class="card"><h3>Playlists</h3><p>Send a playlist link and choose the videos you want from it.</p></div>
-<div class="card"><h3>No ads, no sign-up</h3><p>Open the bot, send a link, download. Nothing to install and no account to create.</p></div>
-<div class="card"><h3>Files up to 50 MB</h3><p>Telegram limits bot files to 50 MB. For bigger files, the free Nabbo app has no such limit.</p></div>
-</div>
-</section>
-
-<section>
-<h2>How it works</h2>
-<ol class="steps">
-<li><span class="n">1</span><div><strong>Open the bot</strong><p>Tap the button above or search @nabdownloader_bot in Telegram, then press Start.</p></div></li>
-<li><span class="n">2</span><div><strong>Send a link</strong><p>Paste a video link from YouTube, Facebook, TikTok, Instagram and more.</p></div></li>
-<li><span class="n">3</span><div><strong>Pick your quality</strong><p>Choose video quality, MP3/M4A audio, subtitles or thumbnail.</p></div></li>
-<li><span class="n">4</span><div><strong>Download in chat</strong><p>The file arrives right in the conversation, ready to save or share.</p></div></li>
-</ol>
-</section>
-
-<section>
-<h2>Questions</h2>
-<div class="faq">
-<details><summary>Is Nabbo Bot free?</summary><p>Yes. Nabbo Bot is completely free, with no ads and no subscription.</p></details>
-<details><summary>Which sites work?</summary><p>YouTube, Facebook, TikTok, Instagram, Pinterest and many more. If a link fails, try the Nabbo app instead.</p></details>
-<details><summary>Why is there a 50 MB limit?</summary><p>Telegram does not let bots send files larger than 50 MB. Pick a smaller quality, or use the free Nabbo app for bigger files: <a href="https://getnabbo.asf.run/">getnabbo.asf.run</a></p></details>
-<details><summary>Do I need to install anything?</summary><p>No. The bot works inside Telegram, in the app or in Telegram Web in your browser.</p></details>
-</div>
-</section>
-
-<footer>
-<p><strong>Nabbo</strong> — Grab any video. Keep it forever.</p>
-<p><a href="https://t.me/nabdownloader_bot">Telegram bot</a> · <a href="https://getnabbo.asf.run/">Nabbo app</a> · <a href="https://github.com/saha-likhon/Nabbo">GitHub</a></p>
-</footer>
-</div>
+<header class="wrap"><div class="brand px"><svg class="mini" width="36" height="36" viewBox="0 0 16 16" shape-rendering="crispEdges"></svg>Nabbo Bot</div><button class="btn" id="mode" type="button">Dark mode</button></header>
+<main>
+<div class="wrap hero"><div><h1>Grab any video. Keep it forever.</h1><p>Send Nabbo Bot a video link on Telegram, pick a format, and get the file right in your chat. Free, with no ads and no sign-up.</p><div class="row"><a class="btn main" href="https://t.me/nabdownloader_bot">Open in Telegram</a><a class="btn" href="#how">How it works</a></div></div>
+<div class="box game"><svg id="bot" viewBox="0 0 16 16"></svg><p id="say">Demo: choose a format and watch me work.</p><div class="bar" id="bar"></div><div class="picks"><button class="btn" type="button">Video</button><button class="btn" type="button">MP3</button><button class="btn" type="button">M4A</button></div></div></div>
+<section class="wrap"><h2>What's in your inventory</h2><div class="grid">
+<div class="box"><h3>Quality choices</h3><p>Pick the video quality that suits your screen and your data.</p></div>
+<div class="box"><h3>MP3 and M4A</h3><p>Only need the sound? Save it as an audio file.</p></div>
+<div class="box"><h3>Subtitles</h3><p>Grab subtitles when the video provides them.</p></div>
+<div class="box"><h3>Thumbnails</h3><p>Save the video's cover image on its own.</p></div>
+<div class="box"><h3>Up to 50 MB</h3><p>Files within this size arrive directly in Telegram.</p></div>
+<div class="box"><h3>Free to play</h3><p>No payment, no ads, no account to create.</p></div></div></section>
+<section class="wrap" id="how"><h2>Three moves to win</h2><ol class="steps">
+<li class="box"><div><h3>Copy the link</h3><p>Copy the address of the video you want.</p></div></li>
+<li class="box"><div><h3>Send it to the bot</h3><p>Paste it into your chat with @nabdownloader_bot.</p></div></li>
+<li class="box"><div><h3>Pick and save</h3><p>Choose a format, then save the file Nabbo sends back.</p></div></li></ol></section>
+<section class="wrap"><div class="box app"><div><h2>File bigger than 50 MB?</h2><p>Level up with the free Nabbo app.</p></div><a class="btn main" href="https://getnabbo.asf.run/">Get the Nabbo app</a></div></section>
+<section class="wrap"><h2>Questions</h2>
+<details class="box"><summary>Is Nabbo Bot free?</summary><p>Yes. There are no ads and no sign-up.</p></details>
+<details class="box"><summary>What is the file size limit?</summary><p>The bot sends files up to 50 MB. Use the Nabbo app for bigger ones.</p></details>
+<details class="box"><summary>Can I download any video I find?</summary><p>Only save videos you own or have permission to download, and follow each site's terms.</p></details></section>
+</main>
+<footer><p class="px">Nabbo Bot</p><p><a href="https://t.me/nabdownloader_bot">@nabdownloader_bot</a>. Made by Rakesh Saha Likhon.</p></footer>
 <script>
-(function(){
-var btn=document.getElementById('themeToggle');
-function label(){btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light mode':'Dark mode';}
-label();
-btn.addEventListener('click',function(){
-var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
-document.documentElement.setAttribute('data-theme',next);
-try{localStorage.setItem('nabbo-bot-theme',next);}catch(e){}
-label();
-});
-})();
+const O='#f97316',K='#191a2e',W='#fff7ed';
+const px=[[7,0,2,1,O],[7,1,2,2,K],[2,3,12,10,K],[3,4,10,8,O],[1,6,1,4,K],[14,6,1,4,K],[4,5,8,5,K],[5,6,2,2,W],[9,6,2,2,W],[6,10,4,1,K],[4,13,3,2,K],[9,13,3,2,K]];
+const art=px.map(([x,y,w,h,c])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`).join('');
+document.querySelectorAll('#bot,.mini').forEach(s=>s.innerHTML=art);
+const root=document.documentElement,mode=document.getElementById('mode');
+function theme(t){root.dataset.theme=t;mode.textContent=t==='dark'?'Light mode':'Dark mode'}
+theme(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+mode.onclick=()=>theme(root.dataset.theme==='dark'?'light':'dark');
+const bar=document.getElementById('bar'),say=document.getElementById('say');
+bar.innerHTML='<i></i>'.repeat(10);let timer;
+document.querySelectorAll('.picks button').forEach(b=>b.onclick=()=>{clearInterval(timer);let n=0;[...bar.children].forEach(c=>c.className='');say.textContent=`Grabbing your ${b.textContent} file…`;timer=setInterval(()=>{bar.children[n++].className='on';if(n===10){clearInterval(timer);say.textContent=`Demo complete. In Telegram, your ${b.textContent} file would arrive now.`}},140);});
 </script>
 </body>
 </html>
